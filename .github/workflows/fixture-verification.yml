@@ -1,0 +1,27 @@
+name: Fixture Verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  fixture-tests:
+    name: Fixture tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
+        with:
+          global-json-file: global.json
+      - name: Record revision and SDK
+        run: |
+          git rev-parse HEAD
+          git rev-parse HEAD^{tree}
+          dotnet --info
+          dotnet --version
+      - name: Run deterministic fixture tests
+        run: dotnet run --project Lab.csproj -c Release
