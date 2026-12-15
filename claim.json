@@ -1,0 +1,14 @@
+{
+  "repository": "pdfpass/pdfpass2-kilo-lab",
+  "issue": 7,
+  "authorization": {
+    "issue_url": "https://github.com/pdfpass/pdfpass2-kilo-lab/issues/7",
+    "manual_run": {
+      "reference": "Owner-authorized manual Kilo prototype, Contender A, staging-only request",
+      "workspace_id": "workspace_b1df8a28-8fe0-4dbb-90dd-0d71457c6c79"
+    }
+  },
+  "attempt_id": "9fcbbaa7-8fb8-43f6-99d4-3647b959cc56",
+  "originating_workspace_id": "workspace_b1df8a28-8fe0-4dbb-90dd-0d71457c6c79",
+  "contender": "A"
+}
